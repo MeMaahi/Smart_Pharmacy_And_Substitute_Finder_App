@@ -1,0 +1,1054 @@
+
+/* STEP 1: Store the colours used throughout our website.
+--primary: #7954C8; stores a colour under a name. Later, var(--primary) lets us reuse that colour without typing the hex code again. */
+:root {
+    --primary: #7954C8;       /* Lavender purple for buttons and links. */
+    --plum: #34234D;          /* Deep plum for headings. */
+    --background: #F4EEFF;    /* Soft lavender page background. */
+    --text: #40364F;          /* Main text colour. */
+    --muted: #766B87;          /* Softer colour for secondary text. */
+    --accent: #FFC9B9;         /* Peach for small decorative highlights. */
+    --white: #FFFFFF;          /* White for cards and input backgrounds. */
+}
+
+/* STEP 2: Make sizing easier to manage across all elements. */
+* {
+    box-sizing: border-box;
+}
+
+/* STEP 3: Set the default appearance of the whole page.
+   Selectors : body selects the main page, input selects input fields, and button:hover applies styling while the pointer is over a button. */
+body {
+    margin: 0;                 /* Removes the browser's default outer gap. */
+    font-family: Arial, sans-serif; /* Uses a readable, common font. */
+    background: var(--background); /* Uses our lavender background. */
+    color: var(--text);        /* Sets the default text colour. */
+    line-height: 1.6;          /* Adds comfortable space between text lines. */
+}
+
+/* STEP 4: Give headings a consistent plum colour. */
+h1, h2, h3 {
+    color: var(--plum);
+    line-height: 1.2;
+}
+
+/* STEP 5: Make links use our main purple colour. */
+a {
+    color: var(--primary);
+    text-decoration: none;     /* Removes the default underline. */
+}
+
+/* STEP 6: Add an underline when a user points at a link. */
+a:hover {
+    text-decoration: underline;
+}
+
+/* STEP 7: Make form labels easy to see. */
+label {
+    display: block;            /* Places each label on its own line. */
+    margin-bottom: 6px;        /* Adds space below the label. */
+    font-weight: bold;         /* Makes the label stand out. */
+}
+
+/* STEP 8: Give text fields a consistent appearance. */
+input {
+    width: 100%;               /* Makes the field fill its container. */
+    padding: 12px;             /* Adds space inside the field. */
+    border: 1px solid #D9CDEB; /* Adds a light lavender border. */
+    border-radius: 10px;       /* Rounds the field's corners. */
+    font-size: 16px;           /* Keeps the input text readable. */
+    background: var(--white);
+    color: var(--text);
+}
+
+/* STEP 9: Highlight the field currently being used. */
+input:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* STEP 10: Style buttons consistently. */
+button {
+    border: none;              /* Removes the browser's default border. */
+    border-radius: 10px;       /* Rounds the button's corners. */
+    padding: 12px 18px;        /* Adds space inside the button. */
+    background: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;           /* Shows a hand pointer on hover. */
+}
+
+/* STEP 11: Give the button a small hover effect. */
+button:hover {
+    background: var(--plum);
+}
+
+/* STEP 12: Reuse this container to keep content centred. 
+classes: .container selects an HTML element with class="container". The same class can be reused on multiple pages.*/
+.container {
+    width: min(100% - 32px, 1100px);
+    margin: 0 auto;            /* Centres the container horizontally. */
+}
+
+/* STEP 13: Display validation messages in a visible style. */
+.message {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* STEP 14: Use red for error messages. */
+.error {
+    color: #B42318;
+}
+
+/* STEP 15: Use purple for successful messages. */
+.success {
+    color: #287D50;
+}
+
+/* STEP 16: Adjust the page for smaller screens.
+Responsive design : @media (max-width: 600px) applies additional rules when the screen is narrow, such as on a phone. */
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;           /* Makes buttons easier to tap on phones. */
+    }
+}
+
+/* STEP 17: Centre the login content on the screen. */
+.auth-page {
+    min-height: 100vh;             /* Makes the page at least as tall as the screen. */
+    display: flex;                 /* Enables flexible layout. */
+    align-items: center;           /* Centres the card vertically. */
+    justify-content: center;       /* Centres the card horizontally. */
+    padding: 32px 16px;            /* Keeps space around the card on small screens. */
+}
+
+/* STEP 18: Style the main login or signup card. */
+.auth-card {
+    width: 100%;                   /* Allows the card to shrink on small screens. */
+    max-width: 440px;              /* Prevents the card from becoming too wide. */
+    background: var(--white);      /* Gives the card a white background. */
+    padding: 32px;                 /* Adds space inside the card. */
+    border-radius: 20px;           /* Rounds the card corners. */
+    box-shadow: 0 12px 35px rgba(52, 35, 77, 0.10);
+    /* Adds a subtle plum-coloured shadow. */
+}
+
+/* STEP 19: Style the brand name at the top of the card. */
+.brand {
+    text-align: center;            /* Centres the brand text. */
+    margin-bottom: 24px;            /* Adds space below the brand. */
+}
+
+.brand h1 {
+    margin-bottom: 6px;            /* Reduces space under the heading. */
+    font-size: 28px;               /* Makes the brand name prominent. */
+}
+
+/* STEP 20: Style the supporting description. */
+.subtitle {
+    color: var(--muted);           /* Uses softer text for secondary information. */
+    margin-top: 0;
+}
+
+/* STEP 21: Add consistent spacing between form fields. */
+.form-group {
+    margin-bottom: 18px;           /* Separates each form field. */
+}
+
+/* STEP 22: Make the submit button fill the card width. */
+.full-button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* STEP 23: Centre the text below the form. */
+.form-footer {
+    text-align: center;
+    margin-top: 22px;
+}
+
+/* STEP 24: Style a small peach-coloured brand mark. */
+.brand-mark {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    background: var(--background);
+    border-radius: 16px;
+    color: var(--primary);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* STEP 25: Make the card more compact on narrow screens.
+.auth-page uses Flexbox to centre the login card.
+.auth-card creates the white card with rounded corners and a subtle shadow.
+.form-group gives each form field consistent spacing.
+.full-button makes the Login button span the full width of the card.
+.brand-mark creates a small decorative logo area. */
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 24px 20px;
+    }
+
+    .brand h1 {
+        font-size: 24px;
+    }
+}
+
+/* STEP 26: Style the top navigation bar. */
+.site-header {
+    background: var(--white);
+    border-bottom: 1px solid #E9E0F5;
+}
+
+/* STEP 27: Arrange the logo and navigation in one row. */
+.nav-container {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* STEP 28: Style the website logo. */
+.site-logo {
+    color: var(--plum);
+    font-size: 21px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* STEP 29: Arrange navigation links with space between them. */
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+/* STEP 30: Style the navigation links. */
+.site-header nav a {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* STEP 31: Highlight the account link. */
+.site-header nav .nav-account {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 14px;
+    border-radius: 9px;
+}
+
+/* STEP 32: Create the main welcome banner. */
+.hero {
+    background: linear-gradient(135deg, #F4EEFF, #FFF3EF);
+    padding: 70px 0;
+}
+
+/* STEP 33: Arrange the text and decorative panel side by side. */
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 48px;
+}
+
+/* STEP 34: Style the small introductory label. */
+.eyebrow {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+/* STEP 35: Make the main heading large and readable. */
+.hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    margin: 14px 0;
+}
+
+/* STEP 36: Style the supporting banner text. */
+.hero-text > p:not(.eyebrow):not(.message) {
+    color: var(--muted);
+    max-width: 560px;
+}
+
+/* STEP 37: Arrange the search input and button together. */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+/* STEP 38: Let the search field use the available space. */
+.search-form input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* STEP 39: Keep the search button at its natural width. */
+.search-form button {
+    width: auto;
+    white-space: nowrap;
+}
+
+/* STEP 40: Create the decorative banner panel. */
+.hero-art {
+    min-height: 260px;
+    border-radius: 28px;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(52, 35, 77, 0.08);
+}
+
+/* STEP 41: Style the large decorative symbol. */
+.medicine-symbol {
+    width: 110px;
+    height: 110px;
+    border-radius: 32px;
+    background: var(--background);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    font-weight: bold;
+}
+
+/* STEP 42: Style the decorative panel message. */
+.hero-art p {
+    color: var(--plum);
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+/* STEP 43: Add space around the feature section. */
+.features {
+    padding-top: 64px;
+    padding-bottom: 48px;
+}
+
+/* STEP 44: Centre the feature section heading. */
+.section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+/* STEP 45: Create three equal feature columns. */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* STEP 46: Style each feature card. */
+.feature-card {
+    background: var(--white);
+    border: 1px solid #E9E0F5;
+    padding: 26px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* STEP 47: Add a subtle hover effect to the cards. */
+.feature-card:hover {
+    box-shadow: 0 12px 28px rgba(52, 35, 77, 0.08);
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+}
+
+/* STEP 48: Make the second card slightly warmer. */
+.feature-card:nth-child(2) {
+    background: #FFF3EF;
+}
+
+/* STEP 49: Style the icon areas. */
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--background);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+/* STEP 50: Style feature descriptions. */
+.feature-card p {
+    color: var(--muted);
+    flex-grow: 1;
+}
+
+/* STEP 51: Emphasize feature links. */
+.feature-card a {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* STEP 52: Style the health reminder section. */
+.health-note {
+    margin-bottom: 55px;
+    padding: 26px;
+    background: var(--white);
+    border-left: 5px solid var(--accent);
+    border-radius: 12px;
+}
+
+/* STEP 53: Make the footer dark plum. */
+.site-footer {
+    background: var(--plum);
+    color: var(--white);
+    text-align: center;
+    padding: 22px 0;
+}
+
+/* STEP 54: Remove extra space from footer paragraphs. */
+.site-footer p {
+    margin: 5px 0;
+}
+
+/* STEP 55: Hide labels visually while keeping them accessible. */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* STEP 56: Adapt the layout for tablets and phones. */
+@media (max-width: 760px) {
+    .nav-container {
+        padding-top: 16px;
+        padding-bottom: 16px;
+        flex-direction: column;
+    }
+
+    .site-header nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero-art {
+        min-height: 200px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* STEP 57: Make the search form comfortable on small phones. */
+@media (max-width: 420px) {
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+}
+/*the most important rules are:
+- display: grid divides the content into columns.
+- grid-template-columns: 1.4fr 0.8fr gives more space to the welcome text than the decorative panel.
+- repeat(3, minmax(0, 1fr)) creates three equal feature columns.
+- flex-grow: 1 helps the feature links line up by allowing the description area to use available space.
+- @media (max-width: 760px) changes the layout for smaller screens so the content stacks vertically.*/
+
+/* STEP 58: Give the medicine page a soft lavender banner. */
+.medicine-hero {
+    background: linear-gradient(135deg, #F4EEFF, #FFF3EF);
+    padding: 48px 0 36px;
+}
+
+/* STEP 59: Limit the banner heading width. */
+.medicine-hero h1 {
+    font-size: clamp(30px, 4vw, 44px);
+    margin: 12px 0;
+}
+
+/* STEP 60: Keep the description readable. */
+.medicine-hero .subtitle {
+    max-width: 650px;
+}
+
+/* STEP 61: Limit the width of the search form. */
+.medicine-search-form {
+    max-width: 720px;
+    margin-top: 24px;
+}
+
+/* STEP 62: Add space between the label and the search field. */
+.medicine-search-form label {
+    margin-bottom: 10px;
+}
+
+/* STEP 63: Give the results section breathing room. */
+.medicine-results-section {
+    padding-top: 38px;
+    padding-bottom: 56px;
+}
+
+/* STEP 64: Arrange the results heading and count. */
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+/* STEP 65: Remove extra space below the results heading. */
+.results-heading h2 {
+    margin: 0;
+}
+
+/* STEP 66: Make the result count softer than the heading. */
+#resultCount {
+    color: var(--muted);
+}
+
+/* STEP 67: Create a responsive grid for medicine cards. */
+.medicine-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* STEP 68: Style each medicine result card. */
+.medicine-card {
+    background: var(--white);
+    border: 1px solid #E9E0F5;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(52, 35, 77, 0.04);
+}
+
+/* STEP 69: Arrange the medicine name and strength. */
+.medicine-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* STEP 70: Style the medicine name. */
+.medicine-card h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+/* STEP 71: Show the strength in a small lavender label. */
+.medicine-strength {
+    background: var(--background);
+    color: var(--plum);
+    padding: 5px 9px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* STEP 72: Style the medicine category. */
+.medicine-category {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* STEP 73: Separate the information sections. */
+.medicine-detail {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #EEE7F6;
+}
+
+/* STEP 74: Make detail labels stand out. */
+.medicine-detail strong {
+    display: block;
+    color: var(--plum);
+    margin-bottom: 5px;
+}
+
+/* STEP 75: Keep body text easy to read. */
+.medicine-card p,
+.medicine-card li {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* STEP 76: Give the safety note a distinct background. */
+.medicine-safety {
+    background: #FFF3EF;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 16px;
+}
+
+/* STEP 77: Style the no-results message. */
+.empty-results {
+    background: var(--white);
+    border: 1px dashed #CBBBE3;
+    border-radius: 14px;
+    padding: 24px;
+    color: var(--muted);
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* STEP 78: Style the educational disclaimer. */
+.medical-disclaimer {
+    margin-top: 30px;
+    padding: 18px;
+    background: #FFF3EF;
+    border-left: 5px solid var(--accent);
+    border-radius: 10px;
+    color: var(--text);
+}
+
+/* STEP 79: Use a single column on smaller screens. */
+@media (max-width: 700px) {
+    .medicine-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* STEP 80: Let the search button fit on narrow phones. */
+@media (max-width: 420px) {
+    .medicine-search-form .search-form {
+        flex-direction: column;
+    }
+
+    .medicine-search-form .search-form button {
+        width: 100%;
+    }
+
+    .medicine-card-header {
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   ABOUT AND CONTACT PAGES
+   ========================================= */
+
+.info-page {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 42px 0 60px;
+}
+
+.info-hero {
+    padding: 48px 36px;
+    margin-bottom: 28px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #F4EEFF, #FFFFFF);
+    text-align: center;
+}
+
+.info-hero h1 {
+    max-width: 760px;
+    margin: 12px auto;
+    color: #34234D;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.2;
+}
+
+.info-hero > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #766B87;
+    line-height: 1.8;
+}
+
+.eyebrow {
+    color: #7954C8;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.info-section {
+    margin: 28px 0;
+    padding: 28px;
+    border: 1px solid #E9DFF8;
+    border-radius: 18px;
+    background: #FFFFFF;
+}
+
+.info-section h2,
+.health-note h2 {
+    margin-top: 0;
+    color: #34234D;
+}
+
+.info-section p,
+.health-note p {
+    color: #766B87;
+    line-height: 1.8;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+    gap: 28px;
+}
+
+.contact-form {
+    padding: 28px;
+    border: 1px solid #E9DFF8;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 12px 35px rgba(52, 35, 77, 0.06);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    color: #40364F;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #D8CCE9;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #40364F;
+    font: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #7954C8;
+    outline-offset: 2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.primary-button {
+    width: 100%;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #7954C8;
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background: #6340AC;
+}
+
+.form-status {
+    color: #40364F;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .info-hero {
+        padding: 34px 20px;
+    }
+
+    .info-section,
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   ACCOUNT PAGE
+   ========================================= */
+
+.account-page {
+    display: grid;
+    place-items: center;
+    min-height: 65vh;
+    padding: 48px 20px;
+}
+
+.account-card {
+    width: min(480px, 100%);
+    padding: 36px;
+    border: 1px solid #E9DFF8;
+    border-radius: 22px;
+    background: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 16px 45px rgba(52, 35, 77, 0.08);
+}
+
+.account-icon {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 22px;
+    background: #F4EEFF;
+    color: #7954C8;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.account-card h1 {
+    margin: 10px 0;
+    color: #34234D;
+}
+
+.account-status {
+    margin: 18px 0;
+    color: #766B87;
+    line-height: 1.7;
+}
+
+.account-actions {
+    display: grid;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.account-link {
+    display: block;
+    padding: 13px 18px;
+    border: 1px solid #7954C8;
+    border-radius: 10px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.account-primary {
+    background: #7954C8;
+    color: #FFFFFF;
+}
+
+.account-primary:hover {
+    background: #6340AC;
+}
+
+.account-secondary {
+    background: #FFFFFF;
+    color: #7954C8;
+}
+
+.account-secondary:hover {
+    background: #F4EEFF;
+}
+
+.account-note {
+    color: #766B87;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+    .account-card {
+        padding: 26px 20px;
+    }
+}
+    
+
+/* =====================================================
+   PHASE 3 UPDATE: CONSISTENT NAVIGATION AND USER PROFILE
+   Each rule below keeps the shared header aligned and responsive.
+   ===================================================== */
+
+.site-header {
+    position: sticky; /* Keeps the navigation visible while a page scrolls. */
+    top: 0; /* Pins the header to the top edge of the browser. */
+    z-index: 100; /* Places the header above ordinary page content. */
+    width: 100%; /* Makes the header span the viewport. */
+    background: rgba(255, 255, 255, 0.98); /* Gives the header a nearly opaque white background. */
+    border-bottom: 1px solid #E9DFF8; /* Separates the header from the page. */
+    box-shadow: 0 4px 18px rgba(52, 35, 77, 0.05); /* Adds a subtle shadow below the header. */
+}
+
+.site-header .nav-container {
+    width: min(1200px, 92%); /* Limits the content width while preserving side margins. */
+    min-height: 78px; /* Gives the header enough vertical space. */
+    margin: 0 auto; /* Centres the navigation container horizontally. */
+    padding: 14px 0; /* Adds vertical breathing room. */
+    display: flex; /* Places the brand and links in a flexible row. */
+    flex-wrap: wrap; /* Allows a clean wrap when the screen is narrow. */
+    align-items: center; /* Aligns the brand and links vertically. */
+    justify-content: space-between; /* Keeps the brand left and navigation right. */
+    gap: 14px 28px; /* Adds spacing between rows and columns. */
+}
+
+.site-header .site-logo {
+    display: inline-flex; /* Aligns the symbol and brand text on one line. */
+    align-items: center; /* Centres the symbol with the text. */
+    gap: 10px; /* Separates the symbol from the words. */
+    flex-shrink: 0; /* Prevents the brand from being squeezed too narrowly. */
+    margin: 0; /* Removes any inherited logo margin. */
+    color: #34234D; /* Uses the deep plum brand colour. */
+    font-size: 1.25rem; /* Gives the brand a clear but compact size. */
+    font-weight: 800; /* Makes the brand name stand out. */
+    letter-spacing: -0.3px; /* Tightens the brand lettering slightly. */
+    text-decoration: none; /* Removes the default link underline. */
+}
+
+.site-header .nav-container nav {
+    display: flex; /* Places the navigation links in a row. */
+    flex-wrap: wrap; /* Allows links to wrap instead of overlapping. */
+    align-items: center; /* Vertically aligns all navigation links. */
+    justify-content: flex-end; /* Aligns links toward the right on wider screens. */
+    gap: 6px; /* Adds consistent space between links. */
+}
+
+.site-header .nav-container nav a {
+    display: inline-flex; /* Lets each link use consistent padding and alignment. */
+    align-items: center; /* Centres link text vertically. */
+    justify-content: center; /* Centres link text horizontally. */
+    padding: 10px 12px; /* Creates a comfortable clickable area. */
+    border-radius: 9px; /* Softens the link corners. */
+    color: #40364F; /* Sets the normal navigation text colour. */
+    font-size: 0.93rem; /* Keeps navigation readable without crowding. */
+    font-weight: 600; /* Makes the links clear. */
+    line-height: 1.4; /* Keeps link height consistent. */
+    text-decoration: none; /* Removes default link underlines. */
+    white-space: nowrap; /* Prevents individual labels breaking mid-word. */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Smooths hover changes. */
+}
+
+.site-header .nav-container nav a:hover,
+.site-header .nav-container nav a[aria-current="page"] {
+    background: #F4EEFF; /* Highlights the hovered or current page. */
+    color: #7954C8; /* Uses the lavender-plum accent for the active link. */
+}
+
+.site-header .nav-container nav a.nav-account {
+    background: #7954C8; /* Makes My Account the primary navigation action. */
+    color: #FFFFFF; /* Keeps the account text readable on purple. */
+}
+
+.site-header .nav-container nav a.nav-account:hover,
+.site-header .nav-container nav a.nav-account[aria-current="page"] {
+    background: #6340AC; /* Darkens the account link on hover/current page. */
+    color: #FFFFFF; /* Preserves white text on the purple background. */
+}
+
+/* Profile page layout rules keep the details card readable on all screens. */
+.profile-page {
+    width: min(760px, 92%); /* Keeps the profile card narrow enough to read. */
+    min-height: 65vh; /* Gives the main area a comfortable height. */
+    margin: 0 auto; /* Centres the page content. */
+    padding: 48px 0 64px; /* Adds space above and below the card. */
+}
+
+.profile-card {
+    padding: clamp(22px, 5vw, 42px); /* Scales card padding with the screen width. */
+    border: 1px solid #E9DFF8; /* Adds a soft lavender border. */
+    border-radius: 22px; /* Rounds the card corners. */
+    background: #FFFFFF; /* Keeps the card background clean. */
+    box-shadow: 0 16px 45px rgba(52, 35, 77, 0.07); /* Adds gentle depth. */
+}
+
+.profile-heading {
+    padding-bottom: 24px; /* Adds space beneath the heading area. */
+    margin-bottom: 26px; /* Separates the heading from the profile details. */
+    border-bottom: 1px solid #E9DFF8; /* Creates a subtle divider. */
+    text-align: center; /* Centres the avatar and heading text. */
+}
+
+.profile-avatar {
+    display: grid; /* Enables easy centring of the avatar letters. */
+    place-items: center; /* Centres the letters vertically and horizontally. */
+    width: 76px; /* Sets avatar width. */
+    height: 76px; /* Sets avatar height. */
+    margin: 0 auto 18px; /* Centres the avatar and spaces it from the label. */
+    border-radius: 24px; /* Gives the avatar soft rounded corners. */
+    background: #F4EEFF; /* Uses the light lavender background. */
+    color: #7954C8; /* Uses the primary accent for the initials. */
+    font-size: 1.6rem; /* Makes the initials visible. */
+    font-weight: 800; /* Makes the initials bold. */
+}
+
+.profile-heading h1 { margin: 8px 0; color: #34234D; } /* Styles the account heading. */
+.profile-heading > p:last-child { color: #766B87; line-height: 1.6; } /* Styles the session status. */
+.profile-card h2 { color: #34234D; font-size: 1.25rem; } /* Styles profile section headings. */
+.profile-details { margin: 20px 0; } /* Adds space around the profile detail list. */
+.profile-details > div { padding: 16px 0; border-bottom: 1px solid #EEE7F7; } /* Separates profile fields. */
+.profile-details dt { margin-bottom: 6px; color: #766B87; font-size: 0.88rem; } /* Styles each field label. */
+.profile-details dd { margin: 0; color: #34234D; font-weight: 650; overflow-wrap: anywhere; } /* Styles values and prevents long emails overflowing. */
+.profile-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; } /* Arranges account buttons. */
+.profile-actions button { flex: 1 1 150px; min-height: 46px; } /* Makes buttons consistent and touch-friendly. */
+
+.secondary-button {
+    padding: 12px 18px; /* Gives the secondary button a comfortable click area. */
+    border: 1px solid #D8CCE9; /* Defines its outline. */
+    border-radius: 10px; /* Matches the primary button's rounded corners. */
+    background: #FFFFFF; /* Keeps the secondary button neutral. */
+    color: #7954C8; /* Uses the primary accent for the label. */
+    font: inherit; /* Matches surrounding typography. */
+    font-weight: 700; /* Makes the action label clear. */
+    cursor: pointer; /* Shows that the element is clickable. */
+}
+.secondary-button:hover { background: #F4EEFF; } /* Highlights the secondary button on hover. */
+[hidden] { display: none !important; } /* Ensures hidden profile forms are not displayed. */
+
+@media (max-width: 760px) {
+    .site-header .nav-container { justify-content: center; gap: 12px; } /* Centres header contents on tablets. */
+    .site-header .site-logo { width: 100%; justify-content: center; } /* Places the brand on its own row. */
+    .site-header .nav-container nav { width: 100%; justify-content: center; gap: 4px; } /* Centres links on the next row. */
+    .site-header .nav-container nav a { padding: 9px 10px; font-size: 0.88rem; } /* Reduces link size slightly on tablets. */
+}
+
+@media (max-width: 420px) {
+    .site-header .nav-container nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; } /* Uses a compact three-column mobile menu. */
+    .site-header .nav-container nav a { white-space: normal; text-align: center; } /* Allows link labels to wrap on very small screens. */
+    .profile-actions { flex-direction: column; } /* Stacks profile buttons on phones. */
+    .profile-actions button { width: 100%; } /* Makes each profile button full width on phones. */
+}

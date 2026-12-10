@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "b5c21759-0ec2-4b64-be4a-8970f4cc5ebb",
+      "name": "maheen fathima",
+      "phone": "9876543210",
+      "email": "maheen@example.com",
+      "passwordSalt": "29836c92285b201278ac73cc9e187fed",
+      "passwordHash": "80c1e9ca35b7ae7ee1754eb282aee3e0d19ce98e4369804e6a7ba51667c5697f34b972b9d9dddb8331d504ef355ebfe23f38366c76029167e6693da10571d32e",
+      "createdAt": "2026-10-26T16:32:47.703Z"
+    },
+    {
+      "id": "4a79ef5c-66e4-42d7-a0d8-43b8a074f455",
+      "name": "ammu",
+      "phone": "9876543211",
+      "email": "ammu@example.com",
+      "passwordSalt": "68d5b92d39ef348d332d884a78b14896",
+      "passwordHash": "7607d5e531649f65ecc9d098b67942d0e9ea871c2736457193774a0239088367a5298490664b6df85ebc851d841bdad89b9324394b8e5601d784bb262ca29c5a",
+      "createdAt": "2026-10-26T16:52:05.484Z"
+    },
+    {
+      "id": "124a485c-39c9-4701-851a-9a8476adffba",
+      "name": "selvi",
+      "phone": "9999988888",
+      "email": "selvi@example.com",
+      "passwordSalt": "37ee1f57c9a5b7ac864508bf5e9003c7",
+      "passwordHash": "bbe437152ffa5d4357bf78f5068f7a4addffd904f95927d1a02808bf3838f1575de39dd477d3a5a053848823d0bbbbb3b1a0bb8ff1be790b14ce9cf9a52b0486",
+      "createdAt": "2026-11-12T07:53:10.211Z"
+    }
+  ]
+}

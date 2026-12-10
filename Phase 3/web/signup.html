@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<!-- Uses modern HTML. -->
+
+<html lang="en">
+<!-- Starts the document in English. -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports standard text characters. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Adapts the layout to the screen size. -->
+
+    <title>Create Account | Smart Pharmacy</title>
+    <!-- Sets the browser tab title. -->
+
+    <link rel="stylesheet" href="/css/style.css">
+    <!-- Loads the existing Phase 3 stylesheet through the Node.js server. -->
+</head>
+
+<body>
+    <!-- Starts the visible content. -->
+
+    <main class="auth-page">
+        <!-- Centres the registration card. -->
+
+        <section class="auth-card">
+            <!-- Creates the white registration card. -->
+
+            <header class="brand">
+                <!-- Groups the brand mark and heading. -->
+
+                <div class="brand-mark" aria-hidden="true">✚</div>
+                <!-- Shows the pharmacy symbol. -->
+
+                <h1>Smart Pharmacy</h1>
+                <!-- Displays the website name. -->
+
+                <p class="subtitle">Your health, our priority.</p>
+                <!-- Displays the brand message. -->
+            </header>
+
+            <h2>Create your account</h2>
+            <!-- Introduces the registration form. -->
+
+            <p class="subtitle">Join us to explore your pharmacy dashboard.</p>
+            <!-- Explains why the user is registering. -->
+
+            <form id="signupForm">
+                <!-- JavaScript identifies this form using its ID. -->
+
+                <div class="form-group">
+                    <!-- Groups the name label and field. -->
+
+                    <label for="fullName">Full name</label>
+                    <!-- Describes the name field. -->
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        minlength="2"
+                        required
+                    >
+                    <!-- Collects the user's name. The name field matches the backend. -->
+                </div>
+
+                <div class="form-group">
+                    <!-- Groups the phone label and field. -->
+
+                    <label for="phone">Phone number</label>
+                    <!-- Describes the phone field. -->
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        inputmode="numeric"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        minlength="10"
+                        required
+                    >
+                    <!-- Collects a 10-digit phone number. The server validates it again. -->
+                </div>
+
+                <div class="form-group">
+                    <!-- Groups the email label and field. -->
+
+                    <label for="signupEmail">Email address</label>
+                    <!-- Describes the email field. -->
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                    <!-- Collects the user's email address. -->
+                </div>
+
+                <div class="form-group">
+                    <!-- Groups the password label and field. -->
+
+                    <label for="signupPassword">Password</label>
+                    <!-- Describes the password field. -->
+
+                    <input
+                        type="password"
+                        id="signupPassword"
+                        name="password"
+                        placeholder="At least 8 characters"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                    <!-- Collects a password with at least eight characters. -->
+                </div>
+
+                <div class="form-group">
+                    <!-- Groups the confirmation label and field. -->
+
+                    <label for="confirmPassword">Confirm password</label>
+                    <!-- Asks the user to re-enter the password. -->
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        placeholder="Re-enter your password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                    >
+                    <!-- JavaScript checks that both password entries match. -->
+                </div>
+
+                <button type="submit" class="full-button">
+                    Create Account
+                </button>
+                <!-- Submits registration to the Phase 3 backend. -->
+
+                <p
+                    id="signupMessage"
+                    class="message"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+                <!-- Displays validation messages and registration results. -->
+            </form>
+
+            <p class="form-footer">
+                Already have an account?
+                <a href="/login.html">Login</a>
+            </p>
+            <!-- Lets existing users return to the login page. -->
+
+        </section>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <!-- Loads the JavaScript that communicates with the Phase 3 backend. -->
+</body>
+</html>
+```

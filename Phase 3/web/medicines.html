@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<!-- Tells the browser to use modern HTML. -->
+
+<html lang="en">
+<!-- Starts the document. -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports standard text characters. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Adapts the layout to different screen sizes. -->
+
+    <title>Medicines | Smart Pharmacy</title>
+    <!-- Sets the browser tab title. -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Loads our shared Lavender & Plum stylesheet. -->
+</head>
+
+<body>
+    <!-- Starts the visible page. -->
+
+    <header class="site-header">
+        <!-- Shared header: the brand stays left and navigation stays evenly spaced. -->
+        <div class="container nav-container">
+            <a class="site-logo" href="home.html"><span aria-hidden="true">✚</span><span>Smart Pharmacy</span></a>
+            <nav aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a href="medicines.html" aria-current="page">Medicines</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="account.html" class="nav-account">My Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contains the main search page content. -->
+
+        <section class="medicine-hero">
+            <!-- Introduces the medicine search page. -->
+
+            <div class="container">
+                <!-- Centres the content. -->
+
+                <p class="eyebrow">SMART PHARMACY DIRECTORY</p>
+                <!-- Displays a small introductory label. -->
+
+                <h1>Find medicine information</h1>
+                <!-- Main page heading. -->
+
+                <p class="subtitle">
+                    Search sample records to explore composition,
+                    strength and general information.
+                </p>
+                <!-- Explains what the search does. -->
+
+                <form id="medicineSearchForm" class="medicine-search-form">
+                    <!-- Form for searching the medicine data. -->
+
+                    <label for="medicineQuery">Medicine name or composition</label>
+                    <!-- Accessible label for the search field. -->
+
+                    <div class="search-form">
+                        <!-- Places the input and button side by side. -->
+
+                        <input
+                            type="search"
+                            id="medicineQuery"
+                            name="search"
+                            placeholder="Try Paracetamol or Cetirizine"
+                            autocomplete="off"
+                        >
+                        <!-- Collects the user's search term. -->
+
+                        <button type="submit">Search</button>
+                        <!-- Starts the search. -->
+                    </div>
+                </form>
+
+                <p id="medicineStatus" class="message" aria-live="polite">
+                    Loading medicine information...
+                </p>
+                <!-- Displays loading, result, or error messages. -->
+            </div>
+        </section>
+
+        <section class="container medicine-results-section">
+            <!-- Contains the search results. -->
+
+            <div class="results-heading">
+                <!-- Groups the results heading and count. -->
+
+                <h2>Medicine information</h2>
+                <!-- Introduces the results. -->
+
+                <p id="resultCount">0 results</p>
+                <!-- JavaScript will update the result count. -->
+            </div>
+
+            <div id="medicineResults" class="medicine-grid">
+                <!-- JavaScript will insert medicine cards here.
+                 The element starts empty. JavaScript will read the medicine records, create a card for each matching medicine, and insert those cards into this area.
+                This is more flexible than writing every card directly in HTML. If we add more records to our data file, the same JavaScript can display them. -->
+            </div>
+
+            <p class="medical-disclaimer">
+                <strong>Important:</strong>
+                This directory is for educational demonstration only.
+                Do not start, stop, or replace a medicine based on these
+                sample records. Confirm medicine choices with a qualified
+                healthcare professional.
+            </p>
+            <!-- Reminds users to verify medicine decisions professionally. -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- Displays the shared footer. -->
+
+        <div class="container">
+            <p>© 2026 Smart Pharmacy and Substitute Finder App</p>
+            <!-- Identifies the project. -->
+
+            <p>Information matters. Your health matters more.</p>
+            <!-- Closing message. -->
+        </div>
+    </footer>
+
+    <script src="js/medicines.js"></script>
+    <!-- Loads the medicine search functionality. -->
+</body>
+</html>

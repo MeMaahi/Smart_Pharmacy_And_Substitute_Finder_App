@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<!-- Tells the browser to use modern HTML. -->
+
+<html lang="en">
+<!-- Starts the document and sets its language. -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports standard text characters. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the page fit desktop and mobile screens. -->
+
+    <title>Home | Smart Pharmacy</title>
+    <!-- Sets the browser tab title. -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Reuses our Lavender & Plum stylesheet. -->
+</head>
+
+<body>
+    <!-- Starts the visible page content. -->
+
+    <header class="site-header">
+        <!-- Shared header: the brand stays left and navigation stays evenly spaced. -->
+        <div class="container nav-container">
+            <a class="site-logo" href="home.html"><span aria-hidden="true">✚</span><span>Smart Pharmacy</span></a>
+            <nav aria-label="Main navigation">
+                <a href="home.html" aria-current="page">Home</a>
+                <a href="medicines.html">Medicines</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="account.html" class="nav-account">My Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contains the main content of the home page. -->
+
+        <section class="hero">
+            <!-- Creates the main welcome banner. -->
+
+            <div class="container hero-content">
+                <!-- Keeps the banner content aligned. -->
+
+                <div class="hero-text">
+                    <!-- Groups the welcome text and search form. -->
+
+                    <p class="eyebrow">WELCOME TO SMART PHARMACY</p>
+                    <!-- Displays a small introductory label. -->
+
+                    <h1>Your health journey starts here.</h1>
+                    <!-- Shows the main page heading. -->
+
+                    <p>
+                        Find medicine information, explore compositions,
+                        and learn about possible alternatives.
+                    </p>
+                    <!-- Explains what users can explore on the website. -->
+
+                    <form id="homeSearchForm" class="search-form">
+                        <!-- Creates a search form for medicine names. -->
+
+                        <label class="visually-hidden" for="medicineSearch">
+                            Search medicines
+                        </label>
+                        <!-- Provides an accessible label for the search field. -->
+
+                        <input
+                            type="search"
+                            id="medicineSearch"
+                            name="medicine"
+                            placeholder="Enter a medicine name..."
+                            required
+                        >
+                        <!-- Collects the medicine name the user wants to find. -->
+
+                        <button type="submit">Search</button>
+                        <!-- Submits the search form. -->
+                    </form>
+
+                    <p id="homeSearchMessage" class="message" aria-live="polite"></p>
+                    <!-- Shows a message if the search cannot proceed. -->
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <!-- Decorative panel to balance the banner layout. -->
+
+                    <div class="medicine-symbol">✚</div>
+                    <!-- Displays a simple pharmacy-inspired symbol. -->
+
+                    <p>Care made simpler.</p>
+                    <!-- Adds a short decorative message. -->
+                </div>
+            </div>
+        </section>
+
+        <section class="features container">
+            <!-- Introduces the website's main features. -->
+
+            <div class="section-heading">
+                <!-- Groups the section title and description. -->
+
+                <p class="eyebrow">EXPLORE SMART PHARMACY</p>
+                <!-- Identifies the section. -->
+
+                <h2>How can we help you today?</h2>
+                <!-- Introduces the feature cards. -->
+
+                <p>Choose a section to get started.</p>
+                <!-- Explains how to use the cards. -->
+            </div>
+
+            <div class="feature-grid">
+                <!-- Arranges the feature cards in a grid. -->
+
+                <article class="feature-card">
+                    <!-- First feature card. -->
+
+                    <div class="feature-icon" aria-hidden="true">⌕</div>
+                    <!-- Displays a search symbol. -->
+
+                    <h3>Medicine Search</h3>
+                    <!-- Names the feature. -->
+
+                    <p>
+                        Explore medicine details, compositions,
+                        and possible alternatives.
+                    </p>
+                    <!-- Briefly describes the feature. -->
+
+                    <a href="medicines.html">Explore medicines →</a>
+                    <!-- Links to the medicine search page. -->
+                </article>
+
+                <article class="feature-card">
+                    <!-- Second feature card. -->
+
+                    <div class="feature-icon" aria-hidden="true">♡</div>
+                    <!-- Displays a heart symbol. -->
+
+                    <h3>My Account</h3>
+                    <!-- Names the account feature. -->
+
+                    <p>
+                        View your account details and manage
+                        your profile information.
+                    </p>
+                    <!-- Describes the intended account feature. -->
+
+                    <a href="account.html">View account →</a>
+                    <!-- Links to the account page. -->
+                </article>
+
+                <article class="feature-card">
+                    <!-- Third feature card. -->
+
+                    <div class="feature-icon" aria-hidden="true">✦</div>
+                    <!-- Displays a decorative symbol. -->
+
+                    <h3>About Our Project</h3>
+                    <!-- Introduces project information. -->
+
+                    <p>
+                        Learn about Smart Pharmacy and its
+                        goal of making medicine information accessible.
+                    </p>
+                    <!-- Explains the purpose of the project. -->
+
+                    <a href="about.html">Learn more →</a>
+                    <!-- Links to the About page. -->
+                </article>
+            </div>
+        </section>
+
+        <section class="health-note container">
+            <!-- Displays a responsible-use reminder. -->
+
+            <h2>A helpful reminder</h2>
+            <!-- Introduces the reminder. -->
+
+            <p>
+                Medicine information on this website is for educational
+                purposes. Consult a qualified healthcare professional
+                before changing or replacing a medicine.
+            </p>
+            <!-- Reminds users not to make medication changes based only on the website. -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- Contains the website footer. -->
+
+        <div class="container">
+            <p>© 2026 Smart Pharmacy and Substitute Finder App</p>
+            <!-- Displays a simple copyright and project label. -->
+
+            <p>Information matters. Your health matters more.</p>
+            <!-- Displays the closing message. -->
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <!-- Loads the home page's JavaScript behaviour. -->
+</body>
+</html>

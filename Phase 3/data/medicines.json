@@ -1,0 +1,51 @@
+
+[
+    {
+        "id": 1,
+        "name": "Paracetamol",
+        "composition": "Paracetamol",
+        "strength": "500 mg",
+        "category": "Pain and fever relief",
+        "description": "Used for temporary relief of pain and fever when appropriate.",
+        "alternatives": [
+            "Other products containing paracetamol with an appropriate matching formulation and strength"
+        ],
+        "safetyNote": "Taking too much paracetamol can cause serious liver damage. Check all ingredients in combination medicines."
+    },
+    {
+        "id": 2,
+        "name": "Ibuprofen",
+        "composition": "Ibuprofen",
+        "strength": "200 mg",
+        "category": "Pain and inflammation relief",
+        "description": "An anti-inflammatory medicine used for certain types of pain and inflammation.",
+        "alternatives": [
+            "No automatic substitute. A healthcare professional should assess the condition and suitability of another medicine."
+        ],
+        "safetyNote": "Ibuprofen is not suitable for everyone, including some people with stomach ulcers, kidney problems, or certain pregnancy-related risks. Ask a healthcare professional if it is appropriate for you."
+    },
+    {
+        "id": 3,
+        "name": "Cetirizine",
+        "composition": "Cetirizine hydrochloride",
+        "strength": "10 mg",
+        "category": "Allergy symptom relief",
+        "description": "An antihistamine used to relieve certain allergy symptoms.",
+        "alternatives": [
+            "Other antihistamines may be considered by a healthcare professional depending on the person's needs."
+        ],
+        "safetyNote": "Cetirizine can cause drowsiness in some people. Follow the product label and ask a healthcare professional if you have questions."
+    },
+    {
+        "id": 4,
+        "name": "Omeprazole",
+        "composition": "Omeprazole",
+        "strength": "20 mg",
+        "category": "Acid-related conditions",
+        "description": "Reduces the amount of acid produced by the stomach.",
+        "alternatives": [
+            "Other acid-reducing treatments may be considered by a healthcare professional based on the condition."
+        ],
+        "safetyNote": "The right treatment depends on the symptoms, other medicines, and medical history. Ask a healthcare professional if symptoms persist."
+    }
+]

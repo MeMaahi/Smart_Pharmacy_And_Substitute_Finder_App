@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Smart Pharmacy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <!-- Shared header: the brand stays left and navigation stays evenly spaced. -->
+        <div class="container nav-container">
+            <a class="site-logo" href="home.html"><span aria-hidden="true">✚</span><span>Smart Pharmacy</span></a>
+            <nav aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a href="medicines.html">Medicines</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+                <a href="account.html" class="nav-account">My Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="info-page">
+        <section class="info-hero">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Contact Smart Pharmacy</h1>
+            <p>
+                Have a question or noticed an issue with the demonstration?
+                Use the form below to enter your message.
+            </p>
+        </section>
+
+        <section class="contact-layout">
+            <div class="info-section">
+                <h2>Project Information</h2>
+                <p>
+                    Smart Pharmacy is an educational project demonstrating
+                    a website interface, medicine search, and planned Java
+                    backend integration.
+                </p>
+                <p>
+                    This demonstration does not provide medical consultation
+                    or emergency assistance.
+                </p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Your name</label>
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email address</label>
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="contactSubject">Subject</label>
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        name="subject"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button class="primary-button" type="submit">
+                    Submit Message
+                </button>
+
+                <p id="contactStatus" class="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Smart Pharmacy and Substitute Finder App</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>

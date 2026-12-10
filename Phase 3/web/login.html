@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<!-- Tells the browser to use modern HTML. -->
+
+<html lang="en">
+<!-- Starts the page and sets its language to English. -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports standard text characters. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the layout responsive on phones and computers. -->
+
+    <title>Login | Smart Pharmacy</title>
+    <!-- Sets the browser tab title. -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Loads our shared Lavender & Plum design. -->
+</head>
+
+<body>
+    <!-- Starts the visible page. -->
+
+    <main class="auth-page">
+        <!-- Centres the login card horizontally and vertically. -->
+
+        <section class="auth-card">
+            <!-- Creates the white login card. -->
+
+            <header class="brand">
+                <!-- Groups the logo and brand text. -->
+
+                <div class="brand-mark" aria-hidden="true">✚</div>
+                <!-- Displays a simple pharmacy-inspired symbol. -->
+
+                <h1>Smart Pharmacy</h1>
+                <!-- Displays the website name. -->
+
+                <p class="subtitle">Your health, our priority.</p>
+                <!-- Shows the short brand message. -->
+            </header>
+
+            <h2>Welcome back!</h2>
+            <!-- Introduces the login form. -->
+
+            <p class="subtitle">Sign in to continue to your account.</p>
+            <!-- Explains the purpose of the page. -->
+
+            <form id="loginForm">
+                <!-- Gives JavaScript an identifier for this form. -->
+
+                <div class="form-group">
+                    <!-- Groups the email label and input. -->
+
+                    <label for="email">Email address</label>
+                    <!-- Connects this label to the email input. -->
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                    <!-- Collects the user's email address. -->
+                </div>
+
+                <div class="form-group">
+                    <!-- Groups the password label and input. -->
+
+                    <label for="password">Password</label>
+                    <!-- Identifies the password field. -->
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                    <!-- Collects the password without displaying its characters. -->
+                </div>
+
+                <button type="submit" class="full-button">
+                    Login
+                </button>
+                <!-- Submits the login form. -->
+
+                <p id="loginMessage" class="message" aria-live="polite"></p>
+                <!-- JavaScript will display feedback here. -->
+            </form>
+
+            <p class="form-footer">
+                Don't have an account?
+                <a href="signup.html">Create an account</a>
+            </p>
+            <!-- Links new users to the sign-up page. -->
+
+        </section>
+    </main>
+<!--Why place the script at the bottom? The browser reads the HTML elements first. When it loads auth.js, the forms are already available for JavaScript to find.-->
+<script src="js/auth.js"></script>
+</body>
+</html>

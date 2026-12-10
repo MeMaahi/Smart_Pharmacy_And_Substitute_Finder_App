@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Declares an HTML5 document. -->
+<html lang="en">
+<!-- Sets the document language for browsers and assistive technology. -->
+<head>
+    <meta charset="UTF-8">
+    <!-- Allows standard Unicode characters. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the layout adapt to phones, tablets, and computers. -->
+    <title>My Account | Smart Pharmacy</title>
+    <!-- Sets the browser-tab title. -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Loads the shared Smart Pharmacy design. -->
+</head>
+<body>
+    <!-- Begins the visible page. -->
+    <header class="site-header">
+        <!-- Keeps the same navigation header on every signed-in page. -->
+        <div class="container nav-container">
+            <!-- Centres the brand and navigation within a shared width. -->
+            <a class="site-logo" href="home.html"><span aria-hidden="true">✚</span><span>Smart Pharmacy</span></a>
+            <!-- Displays the brand and links it to the home page. -->
+            <nav aria-label="Main navigation">
+                <!-- Groups the main navigation links for accessibility. -->
+                <a href="home.html">Home</a>
+                <!-- Opens the protected home page. -->
+                <a href="medicines.html">Medicines</a>
+                <!-- Opens medicine search. -->
+                <a href="about.html">About</a>
+                <!-- Opens project information. -->
+                <a href="contact.html">Contact</a>
+                <!-- Opens the contact form. -->
+                <a href="account.html" aria-current="page">My Account</a>
+                <!-- Highlights the current account page. -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile-page">
+        <!-- Centres the account card and gives it suitable spacing. -->
+        <section class="profile-card" aria-labelledby="accountTitle">
+            <!-- Groups the profile view and editor into one card. -->
+            <div class="profile-heading">
+                <!-- Shows the profile icon and current account status. -->
+                <div class="profile-avatar" aria-hidden="true">SP</div>
+                <!-- Displays a decorative Smart Pharmacy avatar. -->
+                <p class="eyebrow">PERSONAL SPACE</p>
+                <!-- Provides a small section label. -->
+                <h1 id="accountTitle">My Account</h1>
+                <!-- Names the current page. -->
+                <p id="accountStatus" role="status" aria-live="polite">Loading your profile...</p>
+                <!-- JavaScript replaces this with the result from Java. -->
+            </div>
+
+            <section id="profileView" hidden>
+                <!-- Shows the read-only profile only after Java confirms the session. -->
+                <h2>Profile Details</h2>
+                <!-- Introduces the user's personal details. -->
+                <dl class="profile-details">
+                    <!-- Uses a description list to pair labels with values. -->
+                    <div><dt>Full name</dt><dd id="profileName"></dd></div>
+                    <!-- JavaScript fills in the account name. -->
+                    <div><dt>Phone number</dt><dd id="profilePhone"></dd></div>
+                    <!-- JavaScript fills in the account phone number. -->
+                    <div><dt>Email address</dt><dd id="profileEmail"></dd></div>
+                    <!-- JavaScript fills in the account email. -->
+                </dl>
+                <div class="profile-actions">
+                    <!-- Places profile actions together with consistent spacing. -->
+                    <button id="editProfileButton" class="primary-button" type="button">Edit Profile</button>
+                    <!-- Opens the profile-edit form. -->
+                    <button id="logoutButton" class="secondary-button" type="button">Sign Out</button>
+                    <!-- Ends the current server session. -->
+                </div>
+            </section>
+
+            <form id="editProfileForm" hidden>
+                <!-- Keeps the editing form hidden until the user chooses Edit Profile. -->
+                <h2>Edit Profile</h2>
+                <!-- Identifies the editing section. -->
+                <div class="form-group">
+                    <!-- Groups the name label and input. -->
+                    <label for="editName">Full name</label>
+                    <!-- Connects the label to the name input. -->
+                    <input id="editName" name="name" type="text" minlength="2" maxlength="80" autocomplete="name" required>
+                    <!-- Collects the updated name and applies basic browser validation. -->
+                </div>
+                <div class="form-group">
+                    <!-- Groups the phone label and input. -->
+                    <label for="editPhone">Phone number</label>
+                    <!-- Identifies the phone input. -->
+                    <input id="editPhone" name="phone" type="tel" pattern="[+]?[0-9]{10,15}" autocomplete="tel" required>
+                    <!-- Accepts an optional plus sign followed by 10–15 digits. -->
+                </div>
+                <div class="form-group">
+                    <!-- Groups the email label and input. -->
+                    <label for="editEmail">Email address</label>
+                    <!-- Identifies the email input. -->
+                    <input id="editEmail" name="email" type="email" maxlength="254" autocomplete="email" required>
+                    <!-- Collects the updated email address. -->
+                </div>
+                <div class="profile-actions">
+                    <!-- Aligns the save and cancel controls. -->
+                    <button class="primary-button" type="submit">Save Changes</button>
+                    <!-- Sends profile changes to the Java API. -->
+                    <button id="cancelEditButton" class="secondary-button" type="button">Cancel</button>
+                    <!-- Closes the editor without saving. -->
+                </div>
+            </form>
+            <p id="profileMessage" class="form-status" role="status" aria-live="polite"></p>
+            <!-- Displays save, cancel, and sign-out feedback. -->
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- Keeps the footer consistent with the other pages. -->
+        <p>&copy; 2026 Smart Pharmacy and Substitute Finder App</p>
+        <!-- Displays the project copyright line. -->
+    </footer>
+    <script src="js/account.js"></script>
+    <!-- Loads profile retrieval, editing, and sign-out behavior. -->
+</body>
+</html>

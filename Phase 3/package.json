@@ -1,0 +1,15 @@
+
+{
+  "name": "smart-pharmacy-phase3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phase 3 Smart Pharmacy JSON registration and login",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}
